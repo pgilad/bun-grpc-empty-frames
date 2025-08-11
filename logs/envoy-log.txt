@@ -1,0 +1,256 @@
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][http] [source/common/http/conn_manager_impl.cc:136] LoadShedPoint envoy.load_shed_points.http_connection_manager_decode_headers is not found. Is it configured?
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][http] [source/common/http/conn_manager_impl.cc:139] LoadShedPoint envoy.load_shed_points.hcm_ondata_creating_codec is not found. Is it configured?
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][misc] [source/common/event/scaled_range_timer_manager_impl.cc:60] enableTimer called on 0x11b37fab1300 for 3600000ms, min is 3600000ms
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][connection] [source/common/network/connection_impl.cc:510] [Tags: "ConnectionId":"0"] raising connection event 2
+envoy-1  | [2025-08-11 14:09:16.115][17][debug][conn_handler] [source/common/listener_manager/active_tcp_listener.cc:160] [Tags: "ConnectionId":"0"] new connection from 172.18.0.1:52272
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][misc] [source/common/network/tcp_listener_impl.cc:123] TcpListener accepted 1 new connections.
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"0"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"0"] write ready
+envoy-1  | [2025-08-11 14:09:16.115][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"0"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"0"] read returns: 78
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"0"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:1091] LoadShedPoint envoy.load_shed_points.http1_server_abort_dispatch is not found. Is it configured?
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:650] [Tags: "ConnectionId":"0"] parsing 78 bytes
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:592] [Tags: "ConnectionId":"0"] message begin
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][http] [source/common/http/conn_manager_impl.cc:394] [Tags: "ConnectionId":"0"] new stream
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [./source/common/http/filter_manager.h:1193] LoadShedPoint envoy.load_shed_points.http_downstream_filter_check is not found. Is it configured?
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][misc] [source/common/event/scaled_range_timer_manager_impl.cc:60] enableTimer called on 0x11b37fab1380 for 300000ms, min is 300000ms
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:549] [Tags: "ConnectionId":"0"] completed header: key=Host value=localhost:10000
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:549] [Tags: "ConnectionId":"0"] completed header: key=User-Agent value=curl/8.7.1
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:843] [Tags: "ConnectionId":"0"] onHeadersCompleteImpl
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:549] [Tags: "ConnectionId":"0"] completed header: key=Accept value=*/*
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:1205] [Tags: "ConnectionId":"0"] Server: onHeadersComplete size=3
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][http] [source/common/http/http1/codec_impl.cc:956] [Tags: "ConnectionId":"0"] message complete
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][http] [source/common/http/conn_manager_impl.cc:1196] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] request headers complete (end_stream=true):
+envoy-1  | ':authority', 'localhost:10000'
+envoy-1  | ':path', '/'
+envoy-1  | ':method', 'GET'
+envoy-1  | 'user-agent', 'curl/8.7.1'
+envoy-1  | 'accept', '*/*'
+envoy-1  |
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][http] [source/common/http/conn_manager_impl.cc:1179] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] request end stream timestamp recorded
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][connection] [./source/common/network/connection_impl.h:99] [Tags: "ConnectionId":"0"] current connecting state: false
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][router] [source/common/router/router.cc:539] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] cluster 'ratelimit_cluster_bun' match for URL '/envoy.service.ratelimit.v3.RateLimitService/ShouldRateLimit'
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][router] [source/common/router/router.cc:830] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] router decoding headers:
+envoy-1  | ':method', 'POST'
+envoy-1  | ':path', '/envoy.service.ratelimit.v3.RateLimitService/ShouldRateLimit'
+envoy-1  | ':authority', 'ratelimit_cluster_bun'
+envoy-1  | ':scheme', 'http'
+envoy-1  | 'te', 'trailers'
+envoy-1  | 'grpc-timeout', '20m'
+envoy-1  | 'content-type', 'application/grpc'
+envoy-1  | 'x-envoy-internal', 'true'
+envoy-1  | 'x-forwarded-for', '172.18.0.5'
+envoy-1  | 'x-envoy-expected-rq-timeout-ms', '20'
+envoy-1  |
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][pool] [source/common/http/conn_pool_base.cc:78] queueing stream due to no available connections (ready=0 busy=0 connecting=0)
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][pool] [source/common/conn_pool/conn_pool_base.cc:328] trying to create new connection
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][pool] [source/common/conn_pool/conn_pool_base.cc:329] ConnPoolImplBase 0x11b37fdfee00, ready_clients_.size(): 0, busy_clients_.size(): 0, connecting_clients_.size(): 0, connecting_stream_capacity_: 0, num_active_streams_: 0, pending_streams_.size(): 1 per upstream preconnect ratio: 1
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][pool] [source/common/conn_pool/conn_pool_base.cc:136] per-upstream shouldCreateNewConnection returns true for pending 1 active 0 connecting_and_connected_capacity 0 connecting_capacity 0 ratio 1
+envoy-1  | [2025-08-11 14:09:16.116][17][trace][pool] [source/common/conn_pool/conn_pool_base.cc:169] creating new preconnect connection
+envoy-1  | [2025-08-11 14:09:16.116][17][debug][pool] [source/common/conn_pool/conn_pool_base.cc:181] creating a new connection (connecting=0)
+envoy-1  | [2025-08-11 14:09:16.117][17][trace][http2] [source/common/http/http2/codec_impl.cc:1957] Codec does not have Metadata frame support.
+envoy-1  | [2025-08-11 14:09:16.117][17][debug][http2] [source/common/http/http2/codec_impl.cc:1637] [Tags: "ConnectionId":"1"] updating connection-level initial window size to 268435456
+envoy-1  | [2025-08-11 14:09:16.117][17][debug][connection] [./source/common/network/connection_impl.h:99] [Tags: "ConnectionId":"1"] current connecting state: true
+envoy-1  | [2025-08-11 14:09:16.117][17][debug][client] [source/common/http/codec_client.cc:57] [Tags: "ConnectionId":"1"] connecting
+envoy-1  | [2025-08-11 14:09:16.117][17][debug][connection] [source/common/network/connection_impl.cc:1092] [Tags: "ConnectionId":"1"] connecting to 172.18.0.2:18080
+envoy-1  | [2025-08-11 14:09:16.119][17][debug][connection] [source/common/network/connection_impl.cc:1111] [Tags: "ConnectionId":"1"] connection in progress
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][pool] [source/common/conn_pool/conn_pool_base.cc:136] per-upstream shouldCreateNewConnection returns false for pending 1 active 0 connecting_and_connected_capacity 536870912 connecting_capacity 536870912 ratio 1
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http] [source/common/http/filter_manager.cc:573] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] decode headers called: filter=envoy.filters.http.upstream_codec status=4
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http] [source/common/http/filter_manager.cc:573] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] decode headers called: filter=envoy.filters.http.ratelimit status=1
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][misc] [source/common/event/scaled_range_timer_manager_impl.cc:60] enableTimer called on 0x11b37fab1380 for 300000ms, min is 300000ms
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http] [source/common/http/http1/codec_impl.cc:700] [Tags: "ConnectionId":"0"] parsed 78 bytes
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.119][17][debug][connection] [source/common/network/connection_impl.cc:810] [Tags: "ConnectionId":"1"] connected
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:510] [Tags: "ConnectionId":"1"] raising connection event 2
+envoy-1  | [2025-08-11 14:09:16.119][17][debug][client] [source/common/http/codec_client.cc:88] [Tags: "ConnectionId":"1"] connected
+envoy-1  | [2025-08-11 14:09:16.119][17][debug][pool] [source/common/conn_pool/conn_pool_base.cc:365] [Tags: "ConnectionId":"1"] attaching to next stream
+envoy-1  | [2025-08-11 14:09:16.119][17][debug][pool] [source/common/conn_pool/conn_pool_base.cc:219] [Tags: "ConnectionId":"1"] creating stream
+envoy-1  | [2025-08-11 14:09:16.119][17][debug][router] [source/common/router/upstream_request.cc:591] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] pool ready
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][router] [source/common/router/upstream_codec_filter.cc:61] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] proxying headers
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1361] [Tags: "ConnectionId":"1"] send data: bytes=24
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:570] [Tags: "ConnectionId":"1"] writing 24 bytes, end_stream false
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1312] [Tags: "ConnectionId":"1"] about to send frame type=4, flags=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1361] [Tags: "ConnectionId":"1"] send data: bytes=39
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:570] [Tags: "ConnectionId":"1"] writing 39 bytes, end_stream false
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1198] [Tags: "ConnectionId":"1"] sent frame type=4, stream_id=0, length=30
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1312] [Tags: "ConnectionId":"1"] about to send frame type=8, flags=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1361] [Tags: "ConnectionId":"1"] send data: bytes=13
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:570] [Tags: "ConnectionId":"1"] writing 13 bytes, end_stream false
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1198] [Tags: "ConnectionId":"1"] sent frame type=8, stream_id=0, length=4
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1312] [Tags: "ConnectionId":"1"] about to send frame type=1, flags=4
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1361] [Tags: "ConnectionId":"1"] send data: bytes=177
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:570] [Tags: "ConnectionId":"1"] writing 177 bytes, end_stream false
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1198] [Tags: "ConnectionId":"1"] sent frame type=1, stream_id=1, length=168
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http] [source/common/http/filter_manager.cc:66] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] continuing filter chain: filter=0x11b37faf7e30
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][router] [source/common/router/upstream_codec_filter.cc:99] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] proxying 38 bytes
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:570] [Tags: "ConnectionId":"1"] writing 47 bytes, end_stream false
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1198] [Tags: "ConnectionId":"1"] sent frame type=0, stream_id=1, length=38
+envoy-1  | [2025-08-11 14:09:16.119][17][debug][client] [source/common/http/codec_client.cc:142] [Tags: "ConnectionId":"1"] encode complete
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http] [source/common/http/filter_manager.cc:719] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] decode data called: filter=envoy.filters.http.upstream_codec status=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/raw_buffer_socket.cc:70] [Tags: "ConnectionId":"1"] write returns: 300
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 45
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 45 bytes
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1742] [Tags: "ConnectionId":"1"] Http2Visitor::OnFrameHeader(0, 36, 4, 0)
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1050] [Tags: "ConnectionId":"1"] about to recv frame type=4, flags=0, stream_id=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1339] [Tags: "ConnectionId":"1"] track inbound frame type=4 flags=0 length=36 padding_length=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:978] [Tags: "ConnectionId":"1"] dispatched 45 bytes
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1312] [Tags: "ConnectionId":"1"] about to send frame type=4, flags=1
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1361] [Tags: "ConnectionId":"1"] send data: bytes=9
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:570] [Tags: "ConnectionId":"1"] writing 9 bytes, end_stream false
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1198] [Tags: "ConnectionId":"1"] sent frame type=4, stream_id=0, length=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 2
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/raw_buffer_socket.cc:70] [Tags: "ConnectionId":"1"] write returns: 9
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 9
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 9 bytes
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1742] [Tags: "ConnectionId":"1"] Http2Visitor::OnFrameHeader(0, 0, 4, 1)
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1050] [Tags: "ConnectionId":"1"] about to recv frame type=4, flags=1, stream_id=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:1339] [Tags: "ConnectionId":"1"] track inbound frame type=4 flags=1 length=0 padding_length=0
+envoy-1  | [2025-08-11 14:09:16.119][17][trace][http2] [source/common/http/http2/codec_impl.cc:978] [Tags: "ConnectionId":"1"] dispatched 9 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 9
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 9 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1742] [Tags: "ConnectionId":"1"] Http2Visitor::OnFrameHeader(1, 95, 1, 4)
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1050] [Tags: "ConnectionId":"1"] about to recv frame type=1, flags=4, stream_id=1
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1339] [Tags: "ConnectionId":"1"] track inbound frame type=1 flags=4 length=95 padding_length=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:978] [Tags: "ConnectionId":"1"] dispatched 9 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 95
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 95 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1785] [Tags: "ConnectionId":"1"] Http2Visitor::OnEndHeadersForStream(1)
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http] [source/common/http/filter_manager.cc:906] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] commonEncodePrefix end_stream: false, isHalfCloseEnabled: false
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][router] [source/common/router/upstream_request.cc:270] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] end_stream: false, upstream response headers:
+envoy-1  | ':status', '200'
+envoy-1  | 'content-type', 'application/grpc+proto'
+envoy-1  | 'grpc-accept-encoding', 'identity,deflate,gzip'
+envoy-1  | 'grpc-encoding', 'identity'
+envoy-1  | 'date', 'Mon, 11 Aug 2025 14:09:16 GMT'
+envoy-1  |
+envoy-1  | [2025-08-11 14:09:16.121][17][debug][router] [source/common/router/router.cc:1654] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] upstream headers complete: end_stream=false
+envoy-1  | [2025-08-11 14:09:16.121][17][debug][http] [source/common/http/async_client_impl.cc:199] async http request response headers (end_stream=false):
+envoy-1  | ':status', '200'
+envoy-1  | 'content-type', 'application/grpc+proto'
+envoy-1  | 'grpc-accept-encoding', 'identity,deflate,gzip'
+envoy-1  | 'grpc-encoding', 'identity'
+envoy-1  | 'date', 'Mon, 11 Aug 2025 14:09:16 GMT'
+envoy-1  | 'x-envoy-upstream-service-time', '2'
+envoy-1  |
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:978] [Tags: "ConnectionId":"1"] dispatched 95 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 9
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 9 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1742] [Tags: "ConnectionId":"1"] Http2Visitor::OnFrameHeader(1, 7, 0, 0)
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1050] [Tags: "ConnectionId":"1"] about to recv frame type=0, flags=0, stream_id=1
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1793] [Tags: "ConnectionId":"1"] Http2Visitor::OnBeginDataForStream(1, 7)
+envoy-1  | [2025-08-11 14:09:16.121][17][debug][http2] [source/common/http/http2/codec_impl.cc:1805] [Tags: "ConnectionId":"1"] Http2Visitor: remaining data payload: 7, stream_id: 1, end_stream: false
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:978] [Tags: "ConnectionId":"1"] dispatched 9 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 7
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 7 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1834] [Tags: "ConnectionId":"1"] Http2Visitor dispatching DATA for stream 1
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1102] [Tags: "ConnectionId":"1"] recv frame type=DATA stream_id=1
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1339] [Tags: "ConnectionId":"1"] track inbound frame type=0 flags=0 length=7 padding_length=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http] [source/common/http/filter_manager.cc:906] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] commonEncodePrefix end_stream: false, isHalfCloseEnabled: false
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http] [source/common/http/async_client_impl.cc:217] async http request response data (length=7 end_stream=false)
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:978] [Tags: "ConnectionId":"1"] dispatched 7 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 9
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 9 bytes
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1742] [Tags: "ConnectionId":"1"] Http2Visitor::OnFrameHeader(1, 0, 0, 0)
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1050] [Tags: "ConnectionId":"1"] about to recv frame type=0, flags=0, stream_id=1
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1793] [Tags: "ConnectionId":"1"] Http2Visitor::OnBeginDataForStream(1, 0)
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1798] [Tags: "ConnectionId":"1"] Http2Visitor dispatching DATA for stream 1
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1102] [Tags: "ConnectionId":"1"] recv frame type=DATA stream_id=1
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:1339] [Tags: "ConnectionId":"1"] track inbound frame type=0 flags=0 length=0 padding_length=0
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http] [source/common/http/filter_manager.cc:906] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] commonEncodePrefix end_stream: false, isHalfCloseEnabled: false
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http] [source/common/http/async_client_impl.cc:217] async http request response data (length=0 end_stream=false)
+envoy-1  | [2025-08-11 14:09:16.121][17][trace][http2] [source/common/http/http2/codec_impl.cc:978] [Tags: "ConnectionId":"1"] dispatched 9 bytes
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"1"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"1"] write ready
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"1"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"1"] read returns: 9
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/raw_buffer_socket.cc:39] [Tags: "ConnectionId":"1"] read error: Resource temporarily unavailable, code: 0
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:940] [Tags: "ConnectionId":"1"] dispatching 9 bytes
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:1742] [Tags: "ConnectionId":"1"] Http2Visitor::OnFrameHeader(1, 0, 0, 0)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:1050] [Tags: "ConnectionId":"1"] about to recv frame type=0, flags=0, stream_id=1
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:1793] [Tags: "ConnectionId":"1"] Http2Visitor::OnBeginDataForStream(1, 0)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:1798] [Tags: "ConnectionId":"1"] Http2Visitor dispatching DATA for stream 1
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:1102] [Tags: "ConnectionId":"1"] recv frame type=DATA stream_id=1
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:1339] [Tags: "ConnectionId":"1"] track inbound frame type=0 flags=0 length=0 padding_length=0
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http2] [source/common/http/http2/codec_impl.cc:1347] [Tags: "ConnectionId":"1"] error reading frame: Too many consecutive frames with an empty payload received in this HTTP/2 session.
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][client] [source/common/http/codec_client.cc:171] [Tags: "ConnectionId":"1"] Error dispatching received data: Too many consecutive frames with an empty payload
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][connection] [source/common/network/connection_impl.cc:183] [Tags: "ConnectionId":"1"] closing data_to_write=0 type=1
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][connection] [source/common/network/connection_impl.cc:314] [Tags: "ConnectionId":"1"] closing socket: 1
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/connection_impl.cc:510] [Tags: "ConnectionId":"1"] raising connection event 1
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][client] [source/common/http/codec_client.cc:107] [Tags: "ConnectionId":"1"] disconnect. resetting 1 pending requests
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][client] [source/common/http/codec_client.cc:159] [Tags: "ConnectionId":"1"] Request reset. Reason 10
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=1)
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][pool] [source/common/conn_pool/conn_pool_base.cc:254] [Tags: "ConnectionId":"1"] destroying stream: 0 active remaining, readyForStream true, currentUnusedCapacity 536870911
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][router] [source/common/router/router.cc:1479] [Tags: "ConnectionId":"0","StreamId":"6392963881581125399"] upstream reset: reset reason: protocol error, transport failure reason:
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=2)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=3)
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][filter] [source/extensions/filters/common/ratelimit/ratelimit_impl.cc:127] rate limit fail, status=13 msg=
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][filter] [source/extensions/filters/http/ratelimit/ratelimit.cc:222] rate limit status, status=1
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][http] [source/common/http/filter_manager.cc:1094] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] Sending local reply with details rate_limiter_error
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][misc] [source/common/event/scaled_range_timer_manager_impl.cc:60] enableTimer called on 0x11b37fab1380 for 300000ms, min is 300000ms
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http] [source/common/http/filter_manager.cc:906] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] commonEncodePrefix end_stream: true, isHalfCloseEnabled: false
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][http] [source/common/http/filter_manager.cc:1263] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] encode headers called: filter=envoy.filters.http.ratelimit status=0
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][http] [source/common/http/conn_manager_impl.cc:1906] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] encoding headers via codec (end_stream=true):
+envoy-1  | ':status', '500'
+envoy-1  | 'date', 'Mon, 11 Aug 2025 14:09:15 GMT'
+envoy-1  | 'server', 'envoy'
+envoy-1  |
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/connection_impl.cc:570] [Tags: "ConnectionId":"0"] writing 109 bytes, end_stream false
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][http] [source/common/http/conn_manager_impl.cc:2021] [Tags: "ConnectionId":"0","StreamId":"3813948584204056789"] Codec completed encoding stream.
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=4)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=5)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][misc] [source/common/event/scaled_range_timer_manager_impl.cc:60] enableTimer called on 0x11b37fab1300 for 3600000ms, min is 3600000ms
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=6)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=7)
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][pool] [source/common/conn_pool/conn_pool_base.cc:532] [Tags: "ConnectionId":"1"] client disconnected, failure reason:
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=8)
+envoy-1  | [2025-08-11 14:09:16.122][17][debug][pool] [source/common/conn_pool/conn_pool_base.cc:500] invoking 1 idle callback(s) - is_draining_for_deletion_=false
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][upstream] [source/common/upstream/cluster_manager_impl.cc:2192] Erasing idle pool for host rate-limiter-bun
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=9)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][upstream] [source/common/upstream/cluster_manager_impl.cc:2199] Pool container empty for host rate-limiter-bun, erasing host entry
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][main] [source/common/event/dispatcher_impl.cc:127] clearing deferred deletion list (size=9)
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"0"] socket event: 2
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"0"] write ready
+envoy-1  | [2025-08-11 14:09:16.122][17][trace][connection] [source/common/network/raw_buffer_socket.cc:70] [Tags: "ConnectionId":"0"] write returns: 109
+envoy-1  | [2025-08-11 14:09:16.123][17][trace][connection] [source/common/network/connection_impl.cc:655] [Tags: "ConnectionId":"0"] socket event: 3
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][connection] [source/common/network/connection_impl.cc:801] [Tags: "ConnectionId":"0"] write ready
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][connection] [source/common/network/connection_impl.cc:701] [Tags: "ConnectionId":"0"] read ready. dispatch_buffered_data=0
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][connection] [source/common/network/raw_buffer_socket.cc:25] [Tags: "ConnectionId":"0"] read returns: 0
+envoy-1  | [2025-08-11 14:09:16.124][17][debug][connection] [source/common/network/connection_impl.cc:774] [Tags: "ConnectionId":"0"] remote close
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][connection] [source/common/network/connection_impl.cc:294] [Tags: "ConnectionId":"0"] connection is closing not through the filter manager
+envoy-1  | [2025-08-11 14:09:16.124][17][debug][connection] [source/common/network/connection_impl.cc:314] [Tags: "ConnectionId":"0"] closing socket: 0
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][connection] [source/common/network/connection_impl.cc:510] [Tags: "ConnectionId":"0"] raising connection event 0
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][conn_handler] [source/common/listener_manager/active_stream_listener_base.cc:126] [Tags: "ConnectionId":"0"] tcp connection on event 0
+envoy-1  | [2025-08-11 14:09:16.124][17][debug][conn_handler] [source/common/listener_manager/active_stream_listener_base.cc:136] [Tags: "ConnectionId":"0"] adding to cleanup list
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=1)
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][main] [source/common/event/dispatcher_impl.cc:233] item added to deferred deletion list (size=2)
+envoy-1  | [2025-08-11 14:09:16.124][17][trace][main] [source/common/event/dispatcher_impl.cc:127] clearing deferred deletion list (size=2)

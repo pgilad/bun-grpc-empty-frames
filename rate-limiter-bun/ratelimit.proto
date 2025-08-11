@@ -1,0 +1,22 @@
+syntax = "proto3";
+package envoy.service.ratelimit.v3;
+
+message RateLimitDescriptor {
+  message Entry { string key = 1; string value = 2; }
+  repeated Entry entries = 1;
+}
+
+message RateLimitRequest {
+  string domain = 1;
+  repeated RateLimitDescriptor descriptors = 2;
+  uint32 hits_addend = 3;
+}
+
+message RateLimitResponse {
+  enum Code { UNKNOWN = 0; OK = 1; OVER_LIMIT = 2; }
+  Code overall_code = 1;
+}
+
+service RateLimitService {
+  rpc ShouldRateLimit (RateLimitRequest) returns (RateLimitResponse);
+}

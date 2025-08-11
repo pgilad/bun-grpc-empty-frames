@@ -1,0 +1,33 @@
+services:
+  echo:
+    image: hashicorp/http-echo:latest
+    command: ["-text=OK"]
+    expose:
+      - "5678"
+
+  rate-limiter-node:
+    build: ./rate-limiter-node
+    expose:
+      - "18080"
+
+  rate-limiter-bun:
+    build: ./rate-limiter-bun
+    expose:
+      - "18080"
+
+  envoy:
+    image: envoyproxy/envoy:v1.34.3
+    volumes:
+      - ./envoy/envoy.yaml:/etc/envoy/envoy.yaml:ro
+    command: ["envoy", "-c", "/etc/envoy/envoy.yaml", "--log-level", "trace"]
+    ports:
+      - "10000:10000"
+      - "10001:10001"
+      - "9901:9901"
+    depends_on:
+      rate-limiter-bun:
+        condition: service_started
+      rate-limiter-node:
+        condition: service_started
+      echo:
+        condition: service_started

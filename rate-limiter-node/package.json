@@ -1,0 +1,19 @@
+{
+  "name": "nodejs-rl-sidecar",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.4",
+    "@grpc/proto-loader": "0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "start": "node --import tsx server.ts",
+    "build": "tsc",
+    "dev": "tsx watch server.ts"
+  }
+}
