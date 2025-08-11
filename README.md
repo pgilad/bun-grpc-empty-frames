@@ -6,10 +6,10 @@ Under Bun, Envoy observes many consecutive empty DATA frames and never receives 
 
 @grpc/grpc-js server on Bun emits repeated empty HTTP/2 DATA frames and no trailers; Envoy aborts with PROTOCOL_ERROR
 
-Bun version: 1.2.20
-Envoy Proxy: v1.34.3
-@grpc/grpc-js: 1.13.4
-@grpc/proto-loader: 0.8.0
+- Bun version: 1.2.20
+- Envoy Proxy: v1.34.3
+- @grpc/grpc-js: 1.13.4
+- @grpc/proto-loader: 0.8.0
 
 Observed from envoy-proxy logs (running in log-level=trace)
 
